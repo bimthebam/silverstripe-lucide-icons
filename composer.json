@@ -1,6 +1,6 @@
 {
     "name": "bimthebam/silverstripe-lucide-icons",
-    "description": "silverstripe-vendormodule",
+    "description": "Provides Lucide icons as an inline SVG template helper for Silverstripe CMS",
     "type": "silverstripe-vendormodule",
     "keywords": ["silverstripe", "lucide", "icons"],
     "license": "BSD-3-Clause",
