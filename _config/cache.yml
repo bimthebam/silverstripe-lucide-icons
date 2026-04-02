@@ -1,0 +1,12 @@
+---
+Name: lucideicons-cache
+After:
+  - '#corecache'
+---
+
+SilverStripe\Core\Injector\Injector:
+  Psr\SimpleCache\CacheInterface.BimTheBam_LucideIcons_View_Lucide:
+    factory: SilverStripe\Core\Cache\CacheFactory
+    constructor:
+      namespace: 'BimTheBam_LucideIcons_View_Lucide'
+      defaultLifetime: 0
